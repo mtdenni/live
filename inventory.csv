@@ -1,0 +1,21 @@
+product_id,store_id,product_name,units_sold,units_avail,cost
+P101,S01,Whole Milk 1 Gal,42,18,3.49
+P102,S01,Sourdough Bread,35,0,4.99
+P103,S01,Bananas 1 lb,88,25,0.59
+P201,S01,Laundry Detergent,12,40,12.99
+P202,S01,Paper Towels 6 Pack,20,33,8.49
+P301,S01,Wireless Mouse,5,14,24.99
+P101,S02,Whole Milk 1 Gal,51,9,3.49
+P102,S02,Sourdough Bread,29,12,4.99
+P103,S02,Bananas 1 lb,74,0,0.59
+P201,S02,Laundry Detergent,9,52,12.99
+P202,S02,Paper Towels 6 Pack,17,28,8.49
+P301,S02,Wireless Mouse,8,6,24.99
+P101,S03,Whole Milk 1 Gal,38,22,3.49
+P102,S03,Sourdough Bread,31,7,4.99
+P103,S03,Bananas 1 lb,66,31,0.59
+P201,S03,Laundry Detergent,15,0,12.99
+P202,S03,Paper Towels 6 Pack,22,19,8.49
+P301,S03,Wireless Mouse,3,21,24.99
+P401,S01,Cotton T-Shirt,14,36,9.99
+P401,S02,Cotton T-Shirt,11,0,9.99
